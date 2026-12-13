@@ -11,6 +11,7 @@ A few things I've made or maintain:
 
 Noteworthy contributions:
 - **[Vice Clipping Software](https://github.com/eklonofficial/Vice/pulls?q=is%3Apr+author%3A20plays)** — Add a system tray icon, and fix an install script bug that prevented many from installing the software.
+- **[Vela DE](https://github.com/vela-desktop/vela/pulls?q=is%3Apr+author%3A20plays)** — Fix Xwayland quirks and kwallet crash
 
 More stuff lives at **[20plays.com](https://20plays.com)**.
 And more at **[My GitHub Gists](https://gist.github.com/20plays)**.
