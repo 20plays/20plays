@@ -1,6 +1,6 @@
 <a href="https://20plays.com">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-day.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/20plays/20plays/raw/HEAD/assets/hero-day.svg">
     <img src="assets/hero-night.svg" width="100%" alt="A highway sign reading 20plays, Hawaiian rolls are pretty good. Below it, a cat leans out of a silver coupe driving past wind turbines.">
   </picture>
 </a>
